@@ -76,13 +76,15 @@ body {
 /* Contact */
 .contact {
   padding: 40px;
-  background: #eaeaea;
+  background: darkcyan;
   text-align: center;
 }
 
 form {
   max-width: 400px;
   margin: auto;
+ 
+
 }
 
 form input,
@@ -90,6 +92,19 @@ form textarea {
   width: 100%;
   padding: 10px;
   margin: 10px 0;
+  color:#333;
+}
+button{
+  height: 30px;
+  width: 80px;
+  border: 3px solid rgb(16, 19, 16);
+  border-radius: 3px;
+  font-family:Arial, Helvetica, sans-serif;
+  text-decoration: solid;
+  background-color: #ff008c;
+  font-style:normal;
+  text-size-adjust:initial;
+
 }
 
 /* Footer */
